@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/trader-programmer-cat-banner.gif" alt="TOMATOZ — animated Trust me kitten at a pixel art desk with three monitors: monochrome candlesticks, Python code, and footprint orderflow." width="100%" />
+  <img src="assets/trader-programmer-cat-banner-v2.gif" alt="TOMATOZ — animated Trust me kitten exhaling clouds of smoke at a pixel art desk with three inward-facing monitors: monochrome candlesticks, Python code, and footprint orderflow." width="100%" />
 </p>
 
 <h1 align="center">Hey, I'm TOMATOZ 🐈</h1>
